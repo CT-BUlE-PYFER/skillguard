@@ -1,0 +1,19 @@
+[build-system]
+requires = ["setuptools>=68"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "skillguard"
+version = "0.1.0"
+description = "Offline risk scanner for AI coding-agent skills (LeaderboardCoup IOCs + behaviour rules)"
+readme = "README.md"
+license = { text = "MIT" }
+requires-python = ">=3.10"
+authors = [{ name = "CT-BUlE-PYFER" }]
+keywords = ["ai-agent", "skill", "security", "supply-chain", "malware-detection"]
+
+[project.scripts]
+skillguard = "skillguard.cli:main"
+
+[tool.setuptools.packages.find]
+include = ["skillguard*"]

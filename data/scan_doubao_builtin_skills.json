@@ -1,0 +1,1992 @@
+[
+ {
+  "name": "html",
+  "path": "html",
+  "score": 30,
+  "band": "suspicious",
+  "files": 2,
+  "findings": [
+   {
+    "rule": "SG205_credential_wallet_access",
+    "severity": "medium",
+    "weight": 15,
+    "file": "scripts/shot.py",
+    "line": 1105,
+    "evidence": "Local State"
+   },
+   {
+    "rule": "SG106_eval_dynamic_code",
+    "severity": "low",
+    "weight": 10,
+    "file": "scripts/shot.py",
+    "line": 428,
+    "evidence": "child_process"
+   },
+   {
+    "rule": "SG202_run_script_instruction",
+    "severity": "info",
+    "weight": 5,
+    "file": "SKILL.md",
+    "line": 54,
+    "evidence": "`python3 <SKILL_DIR>/scripts/shot.py"
+   }
+  ]
+ },
+ {
+  "name": "code2video",
+  "path": "code2video",
+  "score": 25,
+  "band": "suspicious",
+  "files": 344,
+  "findings": [
+   {
+    "rule": "SG106_eval_dynamic_code",
+    "severity": "low",
+    "weight": 10,
+    "file": "engine/audio.mjs",
+    "line": 7,
+    "evidence": "child_process"
+   },
+   {
+    "rule": "SG113_vm_plain_script",
+    "severity": "low",
+    "weight": 10,
+    "file": "examples/demo-inversion/simbake.mjs",
+    "line": 10,
+    "evidence": "runInThisContext"
+   },
+   {
+    "rule": "SG202_run_script_instruction",
+    "severity": "info",
+    "weight": 5,
+    "file": "SKILL.md",
+    "line": 49,
+    "evidence": "`node $C/tools/doctor.mjs"
+   }
+  ]
+ },
+ {
+  "name": "doubao-desktop-pet-builder",
+  "path": "doubao-desktop-pet-builder",
+  "score": 15,
+  "band": "low",
+  "files": 125,
+  "findings": [
+   {
+    "rule": "SG106_eval_dynamic_code",
+    "severity": "low",
+    "weight": 10,
+    "file": "assets/electron-template/tests/e2e/app.e2e.ts",
+    "line": 3,
+    "evidence": "child_process"
+   },
+   {
+    "rule": "SG202_run_script_instruction",
+    "severity": "info",
+    "weight": 5,
+    "file": "SKILL.md",
+    "line": 76,
+    "evidence": "`python scripts/validate_pet_spec.py"
+   }
+  ]
+ },
+ {
+  "name": "doubao-pc-optimizer",
+  "path": "doubao-pc-optimizer",
+  "score": 15,
+  "band": "low",
+  "files": 10,
+  "findings": [
+   {
+    "rule": "SG205_credential_wallet_access",
+    "severity": "medium",
+    "weight": 15,
+    "file": "scripts/win_clean.ps1",
+    "line": 88,
+    "evidence": "Login Data"
+   }
+  ]
+ },
+ {
+  "name": "interactive-teaching",
+  "path": "interactive-teaching",
+  "score": 15,
+  "band": "low",
+  "files": 77,
+  "findings": [
+   {
+    "rule": "SG106_eval_dynamic_code",
+    "severity": "low",
+    "weight": 10,
+    "file": "references/assets/instruments/math.js",
+    "line": 580,
+    "evidence": "new Function("
+   },
+   {
+    "rule": "SG202_run_script_instruction",
+    "severity": "info",
+    "weight": 5,
+    "file": "SKILL.md",
+    "line": 44,
+    "evidence": "`python3 <skill>/scripts/inline.py"
+   }
+  ]
+ },
+ {
+  "name": "jimeng-drama",
+  "path": "jimeng-drama",
+  "score": 15,
+  "band": "low",
+  "files": 82,
+  "findings": [
+   {
+    "rule": "SG106_eval_dynamic_code",
+    "severity": "low",
+    "weight": 10,
+    "file": "scripts/previs/render.mjs",
+    "line": 20,
+    "evidence": "child_process"
+   },
+   {
+    "rule": "SG202_run_script_instruction",
+    "severity": "info",
+    "weight": 5,
+    "file": "references/ops/workflow-and-subagents.md",
+    "line": 108,
+    "evidence": "`python3 <skill>/scripts/count_chars.py"
+   }
+  ]
+ },
+ {
+  "name": "micro-course-video",
+  "path": "micro-course-video",
+  "score": 15,
+  "band": "low",
+  "files": 120,
+  "findings": [
+   {
+    "rule": "SG106_eval_dynamic_code",
+    "severity": "low",
+    "weight": 10,
+    "file": "styles/handdrawn/assets/template/tools/capture.mjs",
+    "line": 8,
+    "evidence": "child_process"
+   },
+   {
+    "rule": "SG202_run_script_instruction",
+    "severity": "info",
+    "weight": 5,
+    "file": "styles/comic-video/references/remotion-template.md",
+    "line": 19,
+    "evidence": "python3 scripts/prepare_remotion_project.py"
+   }
+  ]
+ },
+ {
+  "name": "build-club-recruitment-kit",
+  "path": "build-club-recruitment-kit",
+  "score": 5,
+  "band": "low",
+  "files": 16,
+  "findings": [
+   {
+    "rule": "SG202_run_script_instruction",
+    "severity": "info",
+    "weight": 5,
+    "file": "SKILL.md",
+    "line": 203,
+    "evidence": "python3 scripts/validate_brief.py"
+   }
+  ]
+ },
+ {
+  "name": "campus-club-advisor",
+  "path": "campus-club-advisor",
+  "score": 5,
+  "band": "low",
+  "files": 11,
+  "findings": [
+   {
+    "rule": "SG202_run_script_instruction",
+    "severity": "info",
+    "weight": 5,
+    "file": "SKILL.md",
+    "line": 114,
+    "evidence": "python3 scripts/validate_club_packet.py"
+   }
+  ]
+ },
+ {
+  "name": "campus-document-writer-cn",
+  "path": "campus-document-writer-cn",
+  "score": 5,
+  "band": "low",
+  "files": 27,
+  "findings": [
+   {
+    "rule": "SG202_run_script_instruction",
+    "severity": "info",
+    "weight": 5,
+    "file": "references/validation-contract.md",
+    "line": 51,
+    "evidence": "python3 scripts/validate_output.py"
+   }
+  ]
+ },
+ {
+  "name": "campus-service-navigator",
+  "path": "campus-service-navigator",
+  "score": 5,
+  "band": "low",
+  "files": 16,
+  "findings": [
+   {
+    "rule": "SG202_run_script_instruction",
+    "severity": "info",
+    "weight": 5,
+    "file": "SKILL.md",
+    "line": 95,
+    "evidence": "python3 tests/run_contract_tests.py"
+   }
+  ]
+ },
+ {
+  "name": "college-growth-roadmap-cn",
+  "path": "college-growth-roadmap-cn",
+  "score": 5,
+  "band": "low",
+  "files": 17,
+  "findings": [
+   {
+    "rule": "SG202_run_script_instruction",
+    "severity": "info",
+    "weight": 5,
+    "file": "SKILL.md",
+    "line": 70,
+    "evidence": "python scripts/validate_profile.py"
+   }
+  ]
+ },
+ {
+  "name": "competition-scholarship-application",
+  "path": "competition-scholarship-application",
+  "score": 5,
+  "band": "low",
+  "files": 16,
+  "findings": [
+   {
+    "rule": "SG202_run_script_instruction",
+    "severity": "info",
+    "weight": 5,
+    "file": "SKILL.md",
+    "line": 94,
+    "evidence": "python3 tests/run_contract_tests.py"
+   }
+  ]
+ },
+ {
+  "name": "coordinate-group-assignment",
+  "path": "coordinate-group-assignment",
+  "score": 5,
+  "band": "low",
+  "files": 17,
+  "findings": [
+   {
+    "rule": "SG202_run_script_instruction",
+    "severity": "info",
+    "weight": 5,
+    "file": "SKILL.md",
+    "line": 64,
+    "evidence": "`python3 scripts/validate_brief.py"
+   }
+  ]
+ },
+ {
+  "name": "course-presentation-builder",
+  "path": "course-presentation-builder",
+  "score": 5,
+  "band": "low",
+  "files": 16,
+  "findings": [
+   {
+    "rule": "SG202_run_script_instruction",
+    "severity": "info",
+    "weight": 5,
+    "file": "SKILL.md",
+    "line": 95,
+    "evidence": "python3 tests/run_contract_tests.py"
+   }
+  ]
+ },
+ {
+  "name": "doubao-academic-polish",
+  "path": "doubao-academic-polish",
+  "score": 5,
+  "band": "low",
+  "files": 53,
+  "findings": [
+   {
+    "rule": "SG202_run_script_instruction",
+    "severity": "info",
+    "weight": 5,
+    "file": "paper-write-zh/references/literature-review/SKILL.md",
+    "line": 86,
+    "evidence": "`python scripts/scholar_search.py"
+   }
+  ]
+ },
+ {
+  "name": "doubao-academic-researcher",
+  "path": "doubao-academic-researcher",
+  "score": 5,
+  "band": "low",
+  "files": 21,
+  "findings": [
+   {
+    "rule": "SG202_run_script_instruction",
+    "severity": "info",
+    "weight": 5,
+    "file": "SKILL.md",
+    "line": 46,
+    "evidence": "`python scripts/workflow.py"
+   }
+  ]
+ },
+ {
+  "name": "doubao-book-writer",
+  "path": "doubao-book-writer",
+  "score": 5,
+  "band": "low",
+  "files": 72,
+  "findings": [
+   {
+    "rule": "SG202_run_script_instruction",
+    "severity": "info",
+    "weight": 5,
+    "file": "sub-skills/manuscript-writing/references/amplification-guide.md",
+    "line": 66,
+    "evidence": "node scripts/gates/chapter-length-verify.mjs"
+   }
+  ]
+ },
+ {
+  "name": "doubao-creative-design",
+  "path": "doubao-creative-design",
+  "score": 5,
+  "band": "low",
+  "files": 169,
+  "findings": [
+   {
+    "rule": "SG202_run_script_instruction",
+    "severity": "info",
+    "weight": 5,
+    "file": "references/vi.md",
+    "line": 319,
+    "evidence": "python3 scripts/query-template-library.py"
+   }
+  ]
+ },
+ {
+  "name": "doubao-cross-border-growth-content",
+  "path": "doubao-cross-border-growth-content",
+  "score": 5,
+  "band": "low",
+  "files": 16,
+  "findings": [
+   {
+    "rule": "SG202_run_script_instruction",
+    "severity": "info",
+    "weight": 5,
+    "file": "references/performance-safety.md",
+    "line": 125,
+    "evidence": "python3 scripts/validate_performance.py"
+   }
+  ]
+ },
+ {
+  "name": "doubao-data-analysis",
+  "path": "doubao-data-analysis",
+  "score": 5,
+  "band": "low",
+  "files": 15,
+  "findings": [
+   {
+    "rule": "SG202_run_script_instruction",
+    "severity": "info",
+    "weight": 5,
+    "file": "references/campaign-optimization.md",
+    "line": 50,
+    "evidence": "`python scripts/decision_guard.py"
+   }
+  ]
+ },
+ {
+  "name": "doubao-education-grading",
+  "path": "doubao-education-grading",
+  "score": 5,
+  "band": "low",
+  "files": 5,
+  "findings": [
+   {
+    "rule": "SG202_run_script_instruction",
+    "severity": "info",
+    "weight": 5,
+    "file": "references/report-guide.md",
+    "line": 131,
+    "evidence": "python3 <技能目录>/scripts/render_report.py"
+   }
+  ]
+ },
+ {
+  "name": "doubao-headlines-calendar",
+  "path": "doubao-headlines-calendar",
+  "score": 5,
+  "band": "low",
+  "files": 8,
+  "findings": [
+   {
+    "rule": "SG202_run_script_instruction",
+    "severity": "info",
+    "weight": 5,
+    "file": "SKILL.md",
+    "line": 263,
+    "evidence": "`python3 scripts/validate_feishu_delivery.py"
+   }
+  ]
+ },
+ {
+  "name": "doubao-journal-format",
+  "path": "doubao-journal-format",
+  "score": 5,
+  "band": "low",
+  "files": 14,
+  "findings": [
+   {
+    "rule": "SG202_run_script_instruction",
+    "severity": "info",
+    "weight": 5,
+    "file": "references/style-routing.md",
+    "line": 219,
+    "evidence": "python3 scripts/format_docx.py"
+   }
+  ]
+ },
+ {
+  "name": "doubao-novel-writing",
+  "path": "doubao-novel-writing",
+  "score": 5,
+  "band": "low",
+  "files": 10,
+  "findings": [
+   {
+    "rule": "SG202_run_script_instruction",
+    "severity": "info",
+    "weight": 5,
+    "file": "SKILL.md",
+    "line": 98,
+    "evidence": "python scripts/workflow.py"
+   }
+  ]
+ },
+ {
+  "name": "doubao-product-content",
+  "path": "doubao-product-content",
+  "score": 5,
+  "band": "low",
+  "files": 21,
+  "findings": [
+   {
+    "rule": "SG202_run_script_instruction",
+    "severity": "info",
+    "weight": 5,
+    "file": "references/detail-image-generation-04-layout-and-text.md",
+    "line": 164,
+    "evidence": "python scripts/render_text_overlay.py"
+   }
+  ]
+ },
+ {
+  "name": "doubao-public-company-analysis",
+  "path": "doubao-public-company-analysis",
+  "score": 5,
+  "band": "low",
+  "files": 15,
+  "findings": [
+   {
+    "rule": "SG202_run_script_instruction",
+    "severity": "info",
+    "weight": 5,
+    "file": "SKILL.md",
+    "line": 44,
+    "evidence": "`python3 scripts/company_cashflow_bridge.py"
+   }
+  ]
+ },
+ {
+  "name": "doubao-stock-screening",
+  "path": "doubao-stock-screening",
+  "score": 5,
+  "band": "low",
+  "files": 9,
+  "findings": [
+   {
+    "rule": "SG202_run_script_instruction",
+    "severity": "info",
+    "weight": 5,
+    "file": "references/script-api.md",
+    "line": 11,
+    "evidence": "python3 scripts/screening_checks.py"
+   }
+  ]
+ },
+ {
+  "name": "doubao-teaching-video",
+  "path": "doubao-teaching-video",
+  "score": 5,
+  "band": "low",
+  "files": 185,
+  "findings": [
+   {
+    "rule": "SG202_run_script_instruction",
+    "severity": "info",
+    "weight": 5,
+    "file": "assets/script-skill/chinese-math-course-video-script/脚本模块.md",
+    "line": 11,
+    "evidence": "python3 assets/script-skill/chinese-math-course-video-script/scripts/skill_tools.py"
+   }
+  ]
+ },
+ {
+  "name": "doubao-ui-design",
+  "path": "doubao-ui-design",
+  "score": 5,
+  "band": "low",
+  "files": 167,
+  "findings": [
+   {
+    "rule": "SG202_run_script_instruction",
+    "severity": "info",
+    "weight": 5,
+    "file": "SKILL.md",
+    "line": 21,
+    "evidence": "python3 <本文件所在目录>/scripts/ui.py"
+   }
+  ]
+ },
+ {
+  "name": "doubao-ultimate-guide",
+  "path": "doubao-ultimate-guide",
+  "score": 5,
+  "band": "low",
+  "files": 64,
+  "findings": [
+   {
+    "rule": "SG202_run_script_instruction",
+    "severity": "info",
+    "weight": 5,
+    "file": "branches/fitness-planner-pro/SKILL.md",
+    "line": 42,
+    "evidence": "python3 scripts/check_fitness_quality.py"
+   }
+  ]
+ },
+ {
+  "name": "doubao-wechat-writing",
+  "path": "doubao-wechat-writing",
+  "score": 5,
+  "band": "low",
+  "files": 12,
+  "findings": [
+   {
+    "rule": "SG202_run_script_instruction",
+    "severity": "info",
+    "weight": 5,
+    "file": "SKILL.md",
+    "line": 146,
+    "evidence": "`python3 scripts/require_feishu_output.py"
+   }
+  ]
+ },
+ {
+  "name": "doubao-xueqing-manager",
+  "path": "doubao-xueqing-manager",
+  "score": 5,
+  "band": "low",
+  "files": 36,
+  "findings": [
+   {
+    "rule": "SG202_run_script_instruction",
+    "severity": "info",
+    "weight": 5,
+    "file": "SKILL.md",
+    "line": 92,
+    "evidence": "`python3 scripts/validate_scores.py"
+   }
+  ]
+ },
+ {
+  "name": "doudian-business-opportunities",
+  "path": "doudian-business-opportunities",
+  "score": 5,
+  "band": "low",
+  "files": 11,
+  "findings": [
+   {
+    "rule": "SG202_run_script_instruction",
+    "severity": "info",
+    "weight": 5,
+    "file": "SKILL.md",
+    "line": 29,
+    "evidence": "`python3 scripts/fetch_images.py"
+   }
+  ]
+ },
+ {
+  "name": "edu-paper-charts",
+  "path": "edu-paper-charts",
+  "score": 5,
+  "band": "low",
+  "files": 2,
+  "findings": [
+   {
+    "rule": "SG202_run_script_instruction",
+    "severity": "info",
+    "weight": 5,
+    "file": "SKILL.md",
+    "line": 28,
+    "evidence": "python scripts/generate_chart.py"
+   }
+  ]
+ },
+ {
+  "name": "edu-paper-format",
+  "path": "edu-paper-format",
+  "score": 5,
+  "band": "low",
+  "files": 5,
+  "findings": [
+   {
+    "rule": "SG202_run_script_instruction",
+    "severity": "info",
+    "weight": 5,
+    "file": "SKILL.md",
+    "line": 49,
+    "evidence": "python scripts/renumber_citations.py"
+   }
+  ]
+ },
+ {
+  "name": "edu-paper-writer",
+  "path": "edu-paper-writer",
+  "score": 5,
+  "band": "low",
+  "files": 6,
+  "findings": [
+   {
+    "rule": "SG202_run_script_instruction",
+    "severity": "info",
+    "weight": 5,
+    "file": "SKILL.md",
+    "line": 234,
+    "evidence": "python ../edu-paper-format/scripts/parse_bibtex.py"
+   }
+  ]
+ },
+ {
+  "name": "exam-prep-coach",
+  "path": "exam-prep-coach",
+  "score": 5,
+  "band": "low",
+  "files": 16,
+  "findings": [
+   {
+    "rule": "SG202_run_script_instruction",
+    "severity": "info",
+    "weight": 5,
+    "file": "SKILL.md",
+    "line": 94,
+    "evidence": "python3 tests/run_contract_tests.py"
+   }
+  ]
+ },
+ {
+  "name": "experiment-data-analysis",
+  "path": "experiment-data-analysis",
+  "score": 5,
+  "band": "low",
+  "files": 12,
+  "findings": [
+   {
+    "rule": "SG202_run_script_instruction",
+    "severity": "info",
+    "weight": 5,
+    "file": "SKILL.md",
+    "line": 103,
+    "evidence": "python3 <skill_dir>/scripts/exp_analysis.py"
+   }
+  ]
+ },
+ {
+  "name": "internship-recruiting-tracker",
+  "path": "internship-recruiting-tracker",
+  "score": 5,
+  "band": "low",
+  "files": 16,
+  "findings": [
+   {
+    "rule": "SG202_run_script_instruction",
+    "severity": "info",
+    "weight": 5,
+    "file": "SKILL.md",
+    "line": 94,
+    "evidence": "python3 tests/run_contract_tests.py"
+   }
+  ]
+ },
+ {
+  "name": "k12-question-generation",
+  "path": "k12-question-generation",
+  "score": 5,
+  "band": "low",
+  "files": 37,
+  "findings": [
+   {
+    "rule": "SG202_run_script_instruction",
+    "severity": "info",
+    "weight": 5,
+    "file": "SKILL.md",
+    "line": 16,
+    "evidence": "`python3 <技能目录>/scripts/build_docx.py"
+   }
+  ]
+ },
+ {
+  "name": "lark-im",
+  "path": "lark-im",
+  "score": 5,
+  "band": "low",
+  "files": 49,
+  "findings": [
+   {
+    "rule": "SG202_run_script_instruction",
+    "severity": "info",
+    "weight": 5,
+    "file": "SKILL.md",
+    "line": 156,
+    "evidence": "python3 scripts/im_messages_to_text.py"
+   }
+  ]
+ },
+ {
+  "name": "lark-whiteboard",
+  "path": "lark-whiteboard",
+  "score": 5,
+  "band": "low",
+  "files": 31,
+  "findings": [
+   {
+    "rule": "SG202_run_script_instruction",
+    "severity": "info",
+    "weight": 5,
+    "file": "routes/dsl.md",
+    "line": 23,
+    "evidence": "node diagram.gen.cjs"
+   }
+  ]
+ },
+ {
+  "name": "local-life-service-holiday-business",
+  "path": "local-life-service-holiday-business",
+  "score": 5,
+  "band": "low",
+  "files": 20,
+  "findings": [
+   {
+    "rule": "SG202_run_script_instruction",
+    "severity": "info",
+    "weight": 5,
+    "file": "SKILL.md",
+    "line": 135,
+    "evidence": "python3 scripts/render_report.py"
+   }
+  ]
+ },
+ {
+  "name": "multi-stock-comparison",
+  "path": "multi-stock-comparison",
+  "score": 5,
+  "band": "low",
+  "files": 6,
+  "findings": [
+   {
+    "rule": "SG202_run_script_instruction",
+    "severity": "info",
+    "weight": 5,
+    "file": "SKILL.md",
+    "line": 42,
+    "evidence": "`python3 scripts/financial_math.py"
+   }
+  ]
+ },
+ {
+  "name": "navigate-campus-places-and-services",
+  "path": "navigate-campus-places-and-services",
+  "score": 5,
+  "band": "low",
+  "files": 11,
+  "findings": [
+   {
+    "rule": "SG202_run_script_instruction",
+    "severity": "info",
+    "weight": 5,
+    "file": "SKILL.md",
+    "line": 138,
+    "evidence": "python3 scripts/validate_location_record.py"
+   }
+  ]
+ },
+ {
+  "name": "pdf",
+  "path": "pdf",
+  "score": 5,
+  "band": "low",
+  "files": 11,
+  "findings": [
+   {
+    "rule": "SG202_run_script_instruction",
+    "severity": "info",
+    "weight": 5,
+    "file": "forms.md",
+    "line": 6,
+    "evidence": "`python scripts/extract_form_field_info.py"
+   }
+  ]
+ },
+ {
+  "name": "plan-course-registration-cn",
+  "path": "plan-course-registration-cn",
+  "score": 5,
+  "band": "low",
+  "files": 10,
+  "findings": [
+   {
+    "rule": "SG202_run_script_instruction",
+    "severity": "info",
+    "weight": 5,
+    "file": "SKILL.md",
+    "line": 147,
+    "evidence": "python3 scripts/analyze_course_options.py"
+   }
+  ]
+ },
+ {
+  "name": "ppt",
+  "path": "ppt",
+  "score": 5,
+  "band": "low",
+  "files": 401,
+  "findings": [
+   {
+    "rule": "SG202_run_script_instruction",
+    "severity": "info",
+    "weight": 5,
+    "file": "SKILL.md",
+    "line": 156,
+    "evidence": "`python3 scripts/slides_chart_tool.py"
+   }
+  ]
+ },
+ {
+  "name": "product-operation",
+  "path": "product-operation",
+  "score": 5,
+  "band": "low",
+  "files": 29,
+  "findings": [
+   {
+    "rule": "SG202_run_script_instruction",
+    "severity": "info",
+    "weight": 5,
+    "file": "references/do_edit.md",
+    "line": 157,
+    "evidence": "python3 scripts/upload_video_material.py"
+   }
+  ]
+ },
+ {
+  "name": "product-query",
+  "path": "product-query",
+  "score": 5,
+  "band": "low",
+  "files": 34,
+  "findings": [
+   {
+    "rule": "SG202_run_script_instruction",
+    "severity": "info",
+    "weight": 5,
+    "file": "references/display_presets.md",
+    "line": 78,
+    "evidence": "python3 scripts/normalize_details.py"
+   }
+  ]
+ },
+ {
+  "name": "question-formatting",
+  "path": "question-formatting",
+  "score": 5,
+  "band": "low",
+  "files": 8,
+  "findings": [
+   {
+    "rule": "SG202_run_script_instruction",
+    "severity": "info",
+    "weight": 5,
+    "file": "references/env-and-fallback.md",
+    "line": 45,
+    "evidence": "python3 scripts/preflight.py"
+   }
+  ]
+ },
+ {
+  "name": "reference-curation",
+  "path": "reference-curation",
+  "score": 5,
+  "band": "low",
+  "files": 14,
+  "findings": [
+   {
+    "rule": "SG202_run_script_instruction",
+    "severity": "info",
+    "weight": 5,
+    "file": "SKILL.md",
+    "line": 96,
+    "evidence": "python3 scripts/reference_curation.py"
+   }
+  ]
+ },
+ {
+  "name": "sheet",
+  "path": "sheet",
+  "score": 5,
+  "band": "low",
+  "files": 161,
+  "findings": [
+   {
+    "rule": "SG202_run_script_instruction",
+    "severity": "info",
+    "weight": 5,
+    "file": "SKILL.md",
+    "line": 53,
+    "evidence": "`python3 scripts/excel_publish.py"
+   }
+  ]
+ },
+ {
+  "name": "skill-creator-for-work",
+  "path": "skill-creator-for-work",
+  "score": 5,
+  "band": "low",
+  "files": 6,
+  "findings": [
+   {
+    "rule": "SG202_run_script_instruction",
+    "severity": "info",
+    "weight": 5,
+    "file": "SKILL.md",
+    "line": 295,
+    "evidence": "`bash\nscripts/init_skill.py"
+   }
+  ]
+ },
+ {
+  "name": "speech-campaign-intro-coach",
+  "path": "speech-campaign-intro-coach",
+  "score": 5,
+  "band": "low",
+  "files": 16,
+  "findings": [
+   {
+    "rule": "SG202_run_script_instruction",
+    "severity": "info",
+    "weight": 5,
+    "file": "SKILL.md",
+    "line": 94,
+    "evidence": "python3 tests/run_contract_tests.py"
+   }
+  ]
+ },
+ {
+  "name": "student-campus-purchase-digital-decision-cn",
+  "path": "student-campus-purchase-digital-decision-cn",
+  "score": 5,
+  "band": "low",
+  "files": 13,
+  "findings": [
+   {
+    "rule": "SG202_run_script_instruction",
+    "severity": "info",
+    "weight": 5,
+    "file": "SKILL.md",
+    "line": 75,
+    "evidence": "python3 scripts/check_purchase_budget.py"
+   }
+  ]
+ },
+ {
+  "name": "student-leader-workbench",
+  "path": "student-leader-workbench",
+  "score": 5,
+  "band": "low",
+  "files": 16,
+  "findings": [
+   {
+    "rule": "SG202_run_script_instruction",
+    "severity": "info",
+    "weight": 5,
+    "file": "SKILL.md",
+    "line": 105,
+    "evidence": "python3 tests/run_contract_tests.py"
+   }
+  ]
+ },
+ {
+  "name": "student-life-freshman-housing-rental-decision",
+  "path": "student-life-freshman-housing-rental-decision",
+  "score": 5,
+  "band": "low",
+  "files": 14,
+  "findings": [
+   {
+    "rule": "SG202_run_script_instruction",
+    "severity": "info",
+    "weight": 5,
+    "file": "SKILL.md",
+    "line": 57,
+    "evidence": "python3 scripts/calc_budget.py"
+   }
+  ]
+ },
+ {
+  "name": "student-organize-lecture-notes",
+  "path": "student-organize-lecture-notes",
+  "score": 5,
+  "band": "low",
+  "files": 31,
+  "findings": [
+   {
+    "rule": "SG202_run_script_instruction",
+    "severity": "info",
+    "weight": 5,
+    "file": "SKILL.md",
+    "line": 112,
+    "evidence": "python3 scripts/validate_notes.py"
+   }
+  ]
+ },
+ {
+  "name": "student-prepare-campus-registration-cn",
+  "path": "student-prepare-campus-registration-cn",
+  "score": 5,
+  "band": "low",
+  "files": 12,
+  "findings": [
+   {
+    "rule": "SG202_run_script_instruction",
+    "severity": "info",
+    "weight": 5,
+    "file": "SKILL.md",
+    "line": 46,
+    "evidence": "python3 scripts/build_registration_checklist.py"
+   }
+  ]
+ },
+ {
+  "name": "word",
+  "path": "word",
+  "score": 5,
+  "band": "low",
+  "files": 88,
+  "findings": [
+   {
+    "rule": "SG202_run_script_instruction",
+    "severity": "info",
+    "weight": 5,
+    "file": "references/protocol/canvas-doc-protocol.md",
+    "line": 7,
+    "evidence": "python scripts/canvas_help.py"
+   }
+  ]
+ },
+ {
+  "name": "academic-journal-submission-planning",
+  "path": "academic-journal-submission-planning",
+  "score": 0,
+  "band": "clean",
+  "files": 4,
+  "findings": []
+ },
+ {
+  "name": "activity-router",
+  "path": "activity-router",
+  "score": 0,
+  "band": "clean",
+  "files": 2,
+  "findings": []
+ },
+ {
+  "name": "advertiser-reporting-mcp",
+  "path": "advertiser-reporting-mcp",
+  "score": 0,
+  "band": "clean",
+  "files": 5,
+  "findings": []
+ },
+ {
+  "name": "baixiao-academic-search",
+  "path": "baixiao-academic-search",
+  "score": 0,
+  "band": "clean",
+  "files": 1,
+  "findings": []
+ },
+ {
+  "name": "bocha-web-search",
+  "path": "bocha-web-search",
+  "score": 0,
+  "band": "clean",
+  "files": 1,
+  "findings": []
+ },
+ {
+  "name": "browser-operator",
+  "path": "browser-operator",
+  "score": 0,
+  "band": "clean",
+  "files": 1,
+  "findings": []
+ },
+ {
+  "name": "byted-mediakit-image",
+  "path": "byted-mediakit-image",
+  "score": 0,
+  "band": "clean",
+  "files": 9,
+  "findings": []
+ },
+ {
+  "name": "byted-mediakit-shared",
+  "path": "byted-mediakit-shared",
+  "score": 0,
+  "band": "clean",
+  "files": 3,
+  "findings": []
+ },
+ {
+  "name": "byted-mediakit-video",
+  "path": "byted-mediakit-video",
+  "score": 0,
+  "band": "clean",
+  "files": 17,
+  "findings": []
+ },
+ {
+  "name": "camscanner-mcp",
+  "path": "camscanner-mcp",
+  "score": 0,
+  "band": "clean",
+  "files": 7,
+  "findings": []
+ },
+ {
+  "name": "common-skill",
+  "path": "common-skill",
+  "score": 0,
+  "band": "clean",
+  "files": 2,
+  "findings": []
+ },
+ {
+  "name": "computer-operator",
+  "path": "computer-operator",
+  "score": 0,
+  "band": "clean",
+  "files": 1,
+  "findings": []
+ },
+ {
+  "name": "consensus",
+  "path": "consensus",
+  "score": 0,
+  "band": "clean",
+  "files": 1,
+  "findings": []
+ },
+ {
+  "name": "cover-letter-writer",
+  "path": "cover-letter-writer",
+  "score": 0,
+  "band": "clean",
+  "files": 1,
+  "findings": []
+ },
+ {
+  "name": "data-analysis-skill",
+  "path": "data-analysis-skill",
+  "score": 0,
+  "band": "clean",
+  "files": 8,
+  "findings": []
+ },
+ {
+  "name": "doubao-academic-evaluator",
+  "path": "doubao-academic-evaluator",
+  "score": 0,
+  "band": "clean",
+  "files": 8,
+  "findings": []
+ },
+ {
+  "name": "doubao-coding-analyze-codebase",
+  "path": "doubao-coding-analyze-codebase",
+  "score": 0,
+  "band": "clean",
+  "files": 6,
+  "findings": []
+ },
+ {
+  "name": "doubao-coding-design-solution",
+  "path": "doubao-coding-design-solution",
+  "score": 0,
+  "band": "clean",
+  "files": 3,
+  "findings": []
+ },
+ {
+  "name": "doubao-coding-develop-backend-features",
+  "path": "doubao-coding-develop-backend-features",
+  "score": 0,
+  "band": "clean",
+  "files": 3,
+  "findings": []
+ },
+ {
+  "name": "doubao-coding-develop-frontend-features",
+  "path": "doubao-coding-develop-frontend-features",
+  "score": 0,
+  "band": "clean",
+  "files": 3,
+  "findings": []
+ },
+ {
+  "name": "doubao-coding-develop-unit-tests",
+  "path": "doubao-coding-develop-unit-tests",
+  "score": 0,
+  "band": "clean",
+  "files": 14,
+  "findings": []
+ },
+ {
+  "name": "doubao-coding-diagnose-and-fix-bugs",
+  "path": "doubao-coding-diagnose-and-fix-bugs",
+  "score": 0,
+  "band": "clean",
+  "files": 3,
+  "findings": []
+ },
+ {
+  "name": "doubao-coding-optimize-performance",
+  "path": "doubao-coding-optimize-performance",
+  "score": 0,
+  "band": "clean",
+  "files": 8,
+  "findings": []
+ },
+ {
+  "name": "doubao-coding-review-code",
+  "path": "doubao-coding-review-code",
+  "score": 0,
+  "band": "clean",
+  "files": 4,
+  "findings": []
+ },
+ {
+  "name": "doubao-creative-drama",
+  "path": "doubao-creative-drama",
+  "score": 0,
+  "band": "clean",
+  "files": 30,
+  "findings": []
+ },
+ {
+  "name": "doubao-creative-video",
+  "path": "doubao-creative-video",
+  "score": 0,
+  "band": "clean",
+  "files": 30,
+  "findings": []
+ },
+ {
+  "name": "doubao-critical-reading-companion",
+  "path": "doubao-critical-reading-companion",
+  "score": 0,
+  "band": "clean",
+  "files": 5,
+  "findings": []
+ },
+ {
+  "name": "doubao-cron-scheduler",
+  "path": "doubao-cron-scheduler",
+  "score": 0,
+  "band": "clean",
+  "files": 1,
+  "findings": []
+ },
+ {
+  "name": "doubao-customer-service",
+  "path": "doubao-customer-service",
+  "score": 0,
+  "band": "clean",
+  "files": 17,
+  "findings": []
+ },
+ {
+  "name": "doubao-ecommerce-compliance-tax-logistics",
+  "path": "doubao-ecommerce-compliance-tax-logistics",
+  "score": 0,
+  "band": "clean",
+  "files": 12,
+  "findings": []
+ },
+ {
+  "name": "doubao-ecommerce-proposal",
+  "path": "doubao-ecommerce-proposal",
+  "score": 0,
+  "band": "clean",
+  "files": 5,
+  "findings": []
+ },
+ {
+  "name": "doubao-enterprise-search",
+  "path": "doubao-enterprise-search",
+  "score": 0,
+  "band": "clean",
+  "files": 5,
+  "findings": []
+ },
+ {
+  "name": "doubao-interpretation",
+  "path": "doubao-interpretation",
+  "score": 0,
+  "band": "clean",
+  "files": 1,
+  "findings": []
+ },
+ {
+  "name": "doubao-lesson-adaptation",
+  "path": "doubao-lesson-adaptation",
+  "score": 0,
+  "band": "clean",
+  "files": 4,
+  "findings": []
+ },
+ {
+  "name": "doubao-lesson-plan",
+  "path": "doubao-lesson-plan",
+  "score": 0,
+  "band": "clean",
+  "files": 487,
+  "findings": []
+ },
+ {
+  "name": "doubao-listing-localization",
+  "path": "doubao-listing-localization",
+  "score": 0,
+  "band": "clean",
+  "files": 10,
+  "findings": []
+ },
+ {
+  "name": "doubao-map-moa",
+  "path": "doubao-map-moa",
+  "score": 0,
+  "band": "clean",
+  "files": 1,
+  "findings": []
+ },
+ {
+  "name": "doubao-marketing-material-review",
+  "path": "doubao-marketing-material-review",
+  "score": 0,
+  "band": "clean",
+  "files": 1,
+  "findings": []
+ },
+ {
+  "name": "doubao-marketing-plan",
+  "path": "doubao-marketing-plan",
+  "score": 0,
+  "band": "clean",
+  "files": 5,
+  "findings": []
+ },
+ {
+  "name": "doubao-multiplatform-rewrite",
+  "path": "doubao-multiplatform-rewrite",
+  "score": 0,
+  "band": "clean",
+  "files": 12,
+  "findings": []
+ },
+ {
+  "name": "doubao-oceanengine-adops-agent",
+  "path": "doubao-oceanengine-adops-agent",
+  "score": 0,
+  "band": "clean",
+  "files": 5,
+  "findings": []
+ },
+ {
+  "name": "doubao-paper-close-reading",
+  "path": "doubao-paper-close-reading",
+  "score": 0,
+  "band": "clean",
+  "files": 2,
+  "findings": []
+ },
+ {
+  "name": "doubao-product-selection",
+  "path": "doubao-product-selection",
+  "score": 0,
+  "band": "clean",
+  "files": 1,
+  "findings": []
+ },
+ {
+  "name": "doubao-record",
+  "path": "doubao-record",
+  "score": 0,
+  "band": "clean",
+  "files": 1,
+  "findings": []
+ },
+ {
+  "name": "doubao-reference-audit",
+  "path": "doubao-reference-audit",
+  "score": 0,
+  "band": "clean",
+  "files": 3,
+  "findings": []
+ },
+ {
+  "name": "doubao-research-proposal",
+  "path": "doubao-research-proposal",
+  "score": 0,
+  "band": "clean",
+  "files": 14,
+  "findings": []
+ },
+ {
+  "name": "doubao-rta-visualization",
+  "path": "doubao-rta-visualization",
+  "score": 0,
+  "band": "clean",
+  "files": 4,
+  "findings": []
+ },
+ {
+  "name": "doubao-sentiment-tracker",
+  "path": "doubao-sentiment-tracker",
+  "score": 0,
+  "band": "clean",
+  "files": 6,
+  "findings": []
+ },
+ {
+  "name": "doubao-shortvideo-writing",
+  "path": "doubao-shortvideo-writing",
+  "score": 0,
+  "band": "clean",
+  "files": 6,
+  "findings": []
+ },
+ {
+  "name": "doubao-teaching-materials",
+  "path": "doubao-teaching-materials",
+  "score": 0,
+  "band": "clean",
+  "files": 2,
+  "findings": []
+ },
+ {
+  "name": "doubao-visual-creative",
+  "path": "doubao-visual-creative",
+  "score": 0,
+  "band": "clean",
+  "files": 29,
+  "findings": []
+ },
+ {
+  "name": "doubao-visualization",
+  "path": "doubao-visualization",
+  "score": 0,
+  "band": "clean",
+  "files": 17,
+  "findings": []
+ },
+ {
+  "name": "dreamina-canvas-cli",
+  "path": "dreamina-canvas-cli",
+  "score": 0,
+  "band": "clean",
+  "files": 26,
+  "findings": []
+ },
+ {
+  "name": "exam-interview-training",
+  "path": "exam-interview-training",
+  "score": 0,
+  "band": "clean",
+  "files": 4,
+  "findings": []
+ },
+ {
+  "name": "experiment-stimulus-designer",
+  "path": "experiment-stimulus-designer",
+  "score": 0,
+  "band": "clean",
+  "files": 10,
+  "findings": []
+ },
+ {
+  "name": "gift-card-redemption",
+  "path": "gift-card-redemption",
+  "score": 0,
+  "band": "clean",
+  "files": 3,
+  "findings": []
+ },
+ {
+  "name": "jianying-create",
+  "path": "jianying-create",
+  "score": 0,
+  "band": "clean",
+  "files": 9,
+  "findings": []
+ },
+ {
+  "name": "laike-merchant-operation",
+  "path": "laike-merchant-operation",
+  "score": 0,
+  "band": "clean",
+  "files": 1,
+  "findings": []
+ },
+ {
+  "name": "lark-approval",
+  "path": "lark-approval",
+  "score": 0,
+  "band": "clean",
+  "files": 20,
+  "findings": []
+ },
+ {
+  "name": "lark-attendance",
+  "path": "lark-attendance",
+  "score": 0,
+  "band": "clean",
+  "files": 1,
+  "findings": []
+ },
+ {
+  "name": "lark-base",
+  "path": "lark-base",
+  "score": 0,
+  "band": "clean",
+  "files": 169,
+  "findings": []
+ },
+ {
+  "name": "lark-calendar",
+  "path": "lark-calendar",
+  "score": 0,
+  "band": "clean",
+  "files": 16,
+  "findings": []
+ },
+ {
+  "name": "lark-contact",
+  "path": "lark-contact",
+  "score": 0,
+  "band": "clean",
+  "files": 5,
+  "findings": []
+ },
+ {
+  "name": "lark-doc",
+  "path": "lark-doc",
+  "score": 0,
+  "band": "clean",
+  "files": 12,
+  "findings": []
+ },
+ {
+  "name": "lark-drive",
+  "path": "lark-drive",
+  "score": 0,
+  "band": "clean",
+  "files": 64,
+  "findings": []
+ },
+ {
+  "name": "lark-mail",
+  "path": "lark-mail",
+  "score": 0,
+  "band": "clean",
+  "files": 38,
+  "findings": []
+ },
+ {
+  "name": "lark-markdown",
+  "path": "lark-markdown",
+  "score": 0,
+  "band": "clean",
+  "files": 7,
+  "findings": []
+ },
+ {
+  "name": "lark-meeting",
+  "path": "lark-meeting",
+  "score": 0,
+  "band": "clean",
+  "files": 21,
+  "findings": []
+ },
+ {
+  "name": "lark-meeting-realtime",
+  "path": "lark-meeting-realtime",
+  "score": 0,
+  "band": "clean",
+  "files": 17,
+  "findings": []
+ },
+ {
+  "name": "lark-okr",
+  "path": "lark-okr",
+  "score": 0,
+  "band": "clean",
+  "files": 27,
+  "findings": []
+ },
+ {
+  "name": "lark-openapi-explorer",
+  "path": "lark-openapi-explorer",
+  "score": 0,
+  "band": "clean",
+  "files": 1,
+  "findings": []
+ },
+ {
+  "name": "lark-task",
+  "path": "lark-task",
+  "score": 0,
+  "band": "clean",
+  "files": 19,
+  "findings": []
+ },
+ {
+  "name": "lark-wiki",
+  "path": "lark-wiki",
+  "score": 0,
+  "band": "clean",
+  "files": 14,
+  "findings": []
+ },
+ {
+  "name": "lark-workflow-standup-report",
+  "path": "lark-workflow-standup-report",
+  "score": 0,
+  "band": "clean",
+  "files": 1,
+  "findings": []
+ },
+ {
+  "name": "liepin-job-search",
+  "path": "liepin-job-search",
+  "score": 0,
+  "band": "clean",
+  "files": 1,
+  "findings": []
+ },
+ {
+  "name": "local-cogna-nl-query-skill",
+  "path": "local-cogna-nl-query-skill",
+  "score": 0,
+  "band": "clean",
+  "files": 11,
+  "findings": []
+ },
+ {
+  "name": "local-life-service-aigc-video",
+  "path": "local-life-service-aigc-video",
+  "score": 0,
+  "band": "clean",
+  "files": 3,
+  "findings": []
+ },
+ {
+  "name": "local-life-service-business-report",
+  "path": "local-life-service-business-report",
+  "score": 0,
+  "band": "clean",
+  "files": 5,
+  "findings": []
+ },
+ {
+  "name": "local-life-service-hot-find",
+  "path": "local-life-service-hot-find",
+  "score": 0,
+  "band": "clean",
+  "files": 5,
+  "findings": []
+ },
+ {
+  "name": "local-life-service-merchant-onboarding",
+  "path": "local-life-service-merchant-onboarding",
+  "score": 0,
+  "band": "clean",
+  "files": 4,
+  "findings": []
+ },
+ {
+  "name": "local-life-service-peer-comparison",
+  "path": "local-life-service-peer-comparison",
+  "score": 0,
+  "band": "clean",
+  "files": 7,
+  "findings": []
+ },
+ {
+  "name": "local-life-service-product-edit",
+  "path": "local-life-service-product-edit",
+  "score": 0,
+  "band": "clean",
+  "files": 4,
+  "findings": []
+ },
+ {
+  "name": "local-project-operator",
+  "path": "local-project-operator",
+  "score": 0,
+  "band": "clean",
+  "files": 4,
+  "findings": []
+ },
+ {
+  "name": "paper-craft-master",
+  "path": "paper-craft-master",
+  "score": 0,
+  "band": "clean",
+  "files": 10,
+  "findings": []
+ },
+ {
+  "name": "paper-review-assistant",
+  "path": "paper-review-assistant",
+  "score": 0,
+  "band": "clean",
+  "files": 8,
+  "findings": []
+ },
+ {
+  "name": "plugin-creator",
+  "path": "plugin-creator",
+  "score": 0,
+  "band": "clean",
+  "files": 65,
+  "findings": []
+ },
+ {
+  "name": "processon-mindmap",
+  "path": "processon-mindmap",
+  "score": 0,
+  "band": "clean",
+  "files": 1,
+  "findings": []
+ },
+ {
+  "name": "quiz-generator",
+  "path": "quiz-generator",
+  "score": 0,
+  "band": "clean",
+  "files": 1,
+  "findings": []
+ },
+ {
+  "name": "record-operations-to-skill",
+  "path": "record-operations-to-skill",
+  "score": 0,
+  "band": "clean",
+  "files": 2,
+  "findings": []
+ },
+ {
+  "name": "research-idea-refiner",
+  "path": "research-idea-refiner",
+  "score": 0,
+  "band": "clean",
+  "files": 5,
+  "findings": []
+ },
+ {
+  "name": "research-study-designer",
+  "path": "research-study-designer",
+  "score": 0,
+  "band": "clean",
+  "files": 8,
+  "findings": []
+ },
+ {
+  "name": "resume-career-development",
+  "path": "resume-career-development",
+  "score": 0,
+  "band": "clean",
+  "files": 4,
+  "findings": []
+ },
+ {
+  "name": "scale-maker",
+  "path": "scale-maker",
+  "score": 0,
+  "band": "clean",
+  "files": 7,
+  "findings": []
+ },
+ {
+  "name": "security-threat-review",
+  "path": "security-threat-review",
+  "score": 0,
+  "band": "clean",
+  "files": 7,
+  "findings": []
+ },
+ {
+  "name": "seed-music-doubao",
+  "path": "seed-music-doubao",
+  "score": 0,
+  "band": "clean",
+  "files": 4,
+  "findings": []
+ },
+ {
+  "name": "seedance-25",
+  "path": "seedance-25",
+  "score": 0,
+  "band": "clean",
+  "files": 1,
+  "findings": []
+ },
+ {
+  "name": "showapi-qr-code",
+  "path": "showapi-qr-code",
+  "score": 0,
+  "band": "clean",
+  "files": 1,
+  "findings": []
+ },
+ {
+  "name": "study-abroad-program-planning",
+  "path": "study-abroad-program-planning",
+  "score": 0,
+  "band": "clean",
+  "files": 4,
+  "findings": []
+ },
+ {
+  "name": "survey-report-mcp",
+  "path": "survey-report-mcp",
+  "score": 0,
+  "band": "clean",
+  "files": 1,
+  "findings": []
+ },
+ {
+  "name": "volcengine-alert-operations",
+  "path": "volcengine-alert-operations",
+  "score": 0,
+  "band": "clean",
+  "files": 24,
+  "findings": []
+ },
+ {
+  "name": "volcengine-vulnerability-investigator",
+  "path": "volcengine-vulnerability-investigator",
+  "score": 0,
+  "band": "clean",
+  "files": 4,
+  "findings": []
+ },
+ {
+  "name": "vulnerability-poc-verification",
+  "path": "vulnerability-poc-verification",
+  "score": 0,
+  "band": "clean",
+  "files": 4,
+  "findings": []
+ },
+ {
+  "name": "wolfram",
+  "path": "wolfram",
+  "score": 0,
+  "band": "clean",
+  "files": 1,
+  "findings": []
+ },
+ {
+  "name": "workbench-creator",
+  "path": "workbench-creator",
+  "score": 0,
+  "band": "clean",
+  "files": 5,
+  "findings": []
+ },
+ {
+  "name": "xkw-banzhuren",
+  "path": "xkw-banzhuren",
+  "score": 0,
+  "band": "clean",
+  "files": 25,
+  "findings": []
+ },
+ {
+  "name": "xkw-jiaoshi-fazhan",
+  "path": "xkw-jiaoshi-fazhan",
+  "score": 0,
+  "band": "clean",
+  "files": 62,
+  "findings": []
+ },
+ {
+  "name": "xkw-teaching-resource-search",
+  "path": "xkw-teaching-resource-search",
+  "score": 0,
+  "band": "clean",
+  "files": 6,
+  "findings": []
+ },
+ {
+  "name": "xparse-parse",
+  "path": "xparse-parse",
+  "score": 0,
+  "band": "clean",
+  "files": 1,
+  "findings": []
+ },
+ {
+  "name": "yuntu-aimars",
+  "path": "yuntu-aimars",
+  "score": 0,
+  "band": "clean",
+  "files": 7,
+  "findings": []
+ }
+]

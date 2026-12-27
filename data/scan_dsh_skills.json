@@ -1,0 +1,76 @@
+[
+ {
+  "name": "ai-bountyteam-crowd",
+  "path": "ai-bountyteam-crowd",
+  "score": 5,
+  "band": "low",
+  "files": 5,
+  "findings": [
+   {
+    "rule": "SG202_run_script_instruction",
+    "severity": "info",
+    "weight": 5,
+    "file": "SKILL.md",
+    "line": 22,
+    "evidence": "`bash scripts/list_projects.sh"
+   }
+  ]
+ },
+ {
+  "name": "pentest-agent",
+  "path": "pentest-agent",
+  "score": 5,
+  "band": "low",
+  "files": 10,
+  "findings": [
+   {
+    "rule": "SG202_run_script_instruction",
+    "severity": "info",
+    "weight": 5,
+    "file": "README.md",
+    "line": 13,
+    "evidence": "node scripts/init.mjs"
+   }
+  ]
+ },
+ {
+  "name": "bounty-js-recon",
+  "path": "bounty-js-recon",
+  "score": 0,
+  "band": "clean",
+  "files": 2,
+  "findings": []
+ },
+ {
+  "name": "bounty-recon",
+  "path": "bounty-recon",
+  "score": 0,
+  "band": "clean",
+  "files": 1,
+  "findings": []
+ },
+ {
+  "name": "bounty-report",
+  "path": "bounty-report",
+  "score": 0,
+  "band": "clean",
+  "files": 2,
+  "findings": []
+ },
+ {
+  "name": "bounty-web-testing",
+  "path": "bounty-web-testing",
+  "score": 0,
+  "band": "clean",
+  "files": 2,
+  "findings": []
+ },
+ {
+  "name": "kali-bridge",
+  "path": "kali-bridge",
+  "score": 0,
+  "band": "clean",
+  "files": 1,
+  "findings": []
+ }
+]
